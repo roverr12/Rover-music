@@ -4,7 +4,7 @@ Aplikasi pemutar musik lokal bertema **Liquid Glassmorphism** yang ditenagai ole
 
 ---
 
-## ⚙️ Auto-Detect OS (Windows vs Linux VPS)
+## Auto-Detect OS (Windows vs Linux VPS)
 
 Server Rover secara otomatis mendeteksi sistem operasi tempat server dijalankan dan menggunakan binary `yt-dlp` yang sesuai dari folder `dist/`:
 
@@ -13,7 +13,7 @@ Server Rover secara otomatis mendeteksi sistem operasi tempat server dijalankan 
 
 ---
 
-## 🌐 Arsitektur Terpisah (Frontend di Vercel & Backend di VPS / Server Bot)
+## Arsitektur Terpisah (Frontend di Vercel & Backend di VPS / Server Bot)
 
 Rover dirancang modular sehingga Frontend dan Backend dapat berjalan bersamaan secara lokal atau terpisah lintas domain (Vercel + VPS):
 
@@ -29,7 +29,7 @@ Rover dirancang modular sehingga Frontend dan Backend dapat berjalan bersamaan s
 
 ---
 
-## 📁 Struktur Direktori
+## Struktur Direktori
 
 ```text
 rover-music/
@@ -69,7 +69,7 @@ rover-music/
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 1. **Auto-Detect Binary**: Menjalankan `dist/yt-dlp.exe` di Windows atau `dist/yt-dlp_linux` saat di-deploy ke VPS Linux tanpa perlu konfigurasi manual.
 2. **Pencarian Musik Langsung (`GET /api/search?q=...`)**:
@@ -86,7 +86,7 @@ rover-music/
 
 ---
 
-## 💻 Cara Menjalankan
+## Cara Menjalankan
 
 ### 1. Menjalankan Server
 Cukup jalankan salah satu perintah berikut:
